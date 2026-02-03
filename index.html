@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo | Portero de Fútbol</title>
+
+    <!-- Fuente Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            border-radius: 18px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-top: 8px;
+            color: #00ff99;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #00ff99;
+            border-left: 4px solid #00ff99;
+            padding-left: 12px;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #e0e0e0;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        ul li::before {
+            content: "⚽";
+            position: absolute;
+            left: 0;
+            color: #00ff99;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #aaaaaa;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+
+            .container {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Leo</h1>
+            <h2>Portero de fútbol | Estudiante preuniversitario</h2>
+        </header>
+
+        <section>
+            <h3>Perfil</h3>
+            <p>
+                Portero de fútbol de 16 años, integrante de la categoría reserva del ADT de Tarma.
+                Comprometido con el alto rendimiento deportivo, la disciplina y el crecimiento personal.
+                Interesado en estudiar Fisioterapia para contribuir a la recuperación y prevención de
+                lesiones en deportistas.
+            </p>
+        </section>
+
+        <section>
+            <h3>Formación Académica</h3>
+            <ul>
+                <li>Estudiante preuniversitario</li>
+                <li>Interés profesional: Fisioterapia deportiva</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Experiencia Deportiva</h3>
+            <ul>
+                <li>Portero – ADT de Tarma (Categoría Reserva)</li>
+                <li>Entrenamiento competitivo y preparación física constante</li>
+                <li>Participación en procesos formativos de fútbol profesional</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Habilidades</h3>
+            <ul>
+                <li>Reflejos y toma de decisiones</li>
+                <li>Juego aéreo y posicionamiento</li>
+                <li>Liderazgo y comunicación defensiva</li>
+                <li>Disciplina y mentalidad competitiva</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Objetivo Profesional</h3>
+            <p>
+                Consolidarme como portero profesional y formarme académicamente en Fisioterapia,
+                con el objetivo de mejorar el rendimiento y la recuperación de futbolistas,
+                especialmente en procesos formativos y en el fútbol peruano.
+            </p>
+        </section>
+
+        <div class="footer">
+            © 2026 · Perfil académico y deportivo
+        </div>
+
+    </div>
+
+</body>
+</html>
